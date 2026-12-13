@@ -19,7 +19,7 @@ Software Engineer with 4+ years of experience building frontend heavy fullstack 
   
   - [adithyaakrishna/nextile](https://github.com/adithyaakrishna/nextile) - One visual logic puzzle a day. Find the pattern, pick the next tile. Sixty seconds, one try. (1 month ago)
   - [adithyaakrishna/medik](https://github.com/adithyaakrishna/medik) -  (3 months ago)
-  - [adithyaakrishna/zonely](https://github.com/adithyaakrishna/zonely) -  (3 months ago)
+  - [adithyaakrishna/zonely](https://github.com/adithyaakrishna/zonely) -  (4 months ago)
   - [adithyaakrishna/agent-activity](https://github.com/adithyaakrishna/agent-activity) - A native macOS menu-bar heatmap for Cursor, Codex, Claude, and GitHub activity. (4 months ago)
   - [adithyaakrishna/ascii-fable](https://github.com/adithyaakrishna/ascii-fable) -  (5 months ago)
 </details>
@@ -32,7 +32,7 @@ Software Engineer with 4+ years of experience building frontend heavy fullstack 
 <details>
   <summary>These are super cool</summary>
   
-  - [slavingia/mote](https://github.com/slavingia/mote) - A small, token-frugal single agent: a soul, memory, skills, git, and a tiny MCP client (1 day ago)
+  - [slavingia/mote](https://github.com/slavingia/mote) - A small, token-frugal single agent: a soul, memory, skills, git, and a tiny MCP client (2 days ago)
   - [jaywcjlove/hotkeys-js](https://github.com/jaywcjlove/hotkeys-js) - ➷ A robust Javascript library for capturing keyboard input. It has no dependencies.  (3 months ago)
   - [mattpocock/skills](https://github.com/mattpocock/skills) - Skills for Real Engineers. Straight from my .agents directory. (3 months ago)
   - [OpenLabs-so/openanalytics](https://github.com/OpenLabs-so/openanalytics) - Open-source, privacy-first and cookieless web analytics with revenue attribution and an MCP server. (3 months ago)
