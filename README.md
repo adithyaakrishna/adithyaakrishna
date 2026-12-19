@@ -32,11 +32,11 @@ Software Engineer with 4+ years of experience building frontend heavy fullstack 
 <details>
   <summary>These are super cool</summary>
   
-  - [ComposioHQ/memebot](https://github.com/ComposioHQ/memebot) - Text a description, get a meme back over iMessage. Composio &#43; Exa &#43; Photon &#43; Eve on Vercel. (2 days ago)
-  - [vercel-labs/eve-software-factory-template](https://github.com/vercel-labs/eve-software-factory-template) - Meet Foreman, an eve Software Factory. (2 days ago)
-  - [TubeLabHQ/youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills) - AI agent skills for YouTube research. Outlier videos, niche finding &amp; validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps &amp; sponsor prospecting. Powered by TubeLab. Works with Claude Code, Cursor, Codex, ChatGPT, Grok. (2 days ago)
-  - [anomalyco/baku](https://github.com/anomalyco/baku) - Agent-first headless Blender: warm daemon, CLI &#43; MCP, the bpy API in JavaScript (Psychoscript, no Python) (2 days ago)
-  - [slavingia/mote](https://github.com/slavingia/mote) - A small, token-frugal single agent: a soul, memory, skills, git, and a tiny MCP client (6 days ago)
+  - [ComposioHQ/memebot](https://github.com/ComposioHQ/memebot) - Text a description, get a meme back over iMessage. Composio &#43; Exa &#43; Photon &#43; Eve on Vercel. (4 days ago)
+  - [vercel-labs/eve-software-factory-template](https://github.com/vercel-labs/eve-software-factory-template) - Meet Foreman, an eve Software Factory. (4 days ago)
+  - [TubeLabHQ/youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills) - AI agent skills for YouTube research. Outlier videos, niche finding &amp; validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps &amp; sponsor prospecting. Powered by TubeLab. Works with Claude Code, Cursor, Codex, ChatGPT, Grok. (4 days ago)
+  - [anomalyco/baku](https://github.com/anomalyco/baku) - Agent-first headless Blender: warm daemon, CLI &#43; MCP, the bpy API in JavaScript (Psychoscript, no Python) (4 days ago)
+  - [slavingia/mote](https://github.com/slavingia/mote) - A small, token-frugal single agent: a soul, memory, skills, git, and a tiny MCP client (1 week ago)
 </details>
 
 <br>
