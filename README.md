@@ -32,8 +32,8 @@ Software Engineer with 4+ years of experience building frontend heavy fullstack 
 <details>
   <summary>These are super cool</summary>
   
-  - [hud-evals/hud-python](https://github.com/hud-evals/hud-python) - The framework for evals and RL environments. (1 day ago)
-  - [aarondolan/inkling](https://github.com/aarondolan/inkling) - iPhone notifications, people first, on the Xteink X4 Pro, so your phone stays locked (4 days ago)
+  - [hud-evals/hud-python](https://github.com/hud-evals/hud-python) - The framework for evals and RL environments. (2 days ago)
+  - [aarondolan/inkling](https://github.com/aarondolan/inkling) - iPhone notifications, people first, on the Xteink X4 Pro, so your phone stays locked (5 days ago)
   - [ComposioHQ/memebot](https://github.com/ComposioHQ/memebot) - Text a description, get a meme back over iMessage. Composio &#43; Exa &#43; Photon &#43; Eve on Vercel. (1 week ago)
   - [vercel-labs/eve-software-factory-template](https://github.com/vercel-labs/eve-software-factory-template) - Meet Foreman, an eve Software Factory. (1 week ago)
   - [TubeLabHQ/youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills) - AI agent skills for YouTube research. Outlier videos, niche finding &amp; validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps &amp; sponsor prospecting. Powered by TubeLab. Works with Claude Code, Cursor, Codex, ChatGPT, Grok. (1 week ago)
