@@ -32,7 +32,7 @@ Software Engineer with 4+ years of experience building frontend heavy fullstack 
 <details>
   <summary>These are super cool</summary>
   
-  - [hud-evals/hud-python](https://github.com/hud-evals/hud-python) - The framework for evals and RL environments. (6 days ago)
+  - [hud-evals/hud-python](https://github.com/hud-evals/hud-python) - The framework for evals and RL environments. (1 week ago)
   - [aarondolan/inkling](https://github.com/aarondolan/inkling) - iPhone notifications, people first, on the Xteink X4 Pro, so your phone stays locked (1 week ago)
   - [ComposioHQ/memebot](https://github.com/ComposioHQ/memebot) - Text a description, get a meme back over iMessage. Composio &#43; Exa &#43; Photon &#43; Eve on Vercel. (2 weeks ago)
   - [vercel-labs/eve-software-factory-template](https://github.com/vercel-labs/eve-software-factory-template) - Meet Foreman, an eve Software Factory. (2 weeks ago)
